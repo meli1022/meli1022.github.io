@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+<rect x="34" y="4" width="252" height="192" rx="16" fill="#211d26"/>
+<rect x="43" y="13" width="234" height="174" rx="8" fill="#faf9fb"/>
+<text x="160" y="58" text-anchor="middle" font-family="Segoe UI,sans-serif" font-size="16" fill="#312337">Shared iPad</text>
+<defs><g id="person"><circle r="26"/><circle cy="-7" r="8" fill="white"/><path d="M-15 14 Q0 -11 15 14Z" fill="white"/></g></defs>
+<use href="#person" x="94" y="110" fill="#69416f"/><use href="#person" x="160" y="110" fill="#b67594"/><use href="#person" x="226" y="110" fill="#62799c"/>
+<path d="M134 179h52" stroke="#211d26" stroke-width="3" stroke-linecap="round"/>
+</svg>
